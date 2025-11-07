@@ -15,11 +15,11 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Generic Web FE Setup",
-  description: `Generic Web FE Setup`,
+  title: "Test Table Sample",
+  description: `Test Table Sample`,
   openGraph: {
-    title: "Generic Web FE Setup",
-    description: `Generic Web FE Setup`,
+    title: "Test Table Sample",
+    description: `Test Table Sample`,
     // images: [
     //   {
     //     url: "",
